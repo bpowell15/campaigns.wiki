@@ -1,42 +1,42 @@
 
-# General 
+## General 
 ### App 
   - Navbar
   - User Navbar
   - Main Page
-# Session Form
+## Session Form
 ### SessionFormContainer
   - SessionForm
 
-# Dashboard/ CampaignShow
+## Dashboard/ CampaignShow
 ### CampaignShowContainer
   - SubscriberStatistics
   - Actions (New Campaign, New Segment, Design Upload)
   - Feedback
   - VisitorSources 
 
-# Campaign Form
+## Campaign Form
 ### CampaignFormContainer
   - CampaignType
   -CampaignForm (based on type) 
     + (Title, language, start, end, where to share) 
 
-# User Nav
+## User Nav
 ### UserNavContainer
   - CampaignIndex
     + CampaingIndexItem
   - AccountNav 
 
 
-# User Profile 
+## User Profile 
 ### UserInfoContainer
   - UserInfoForm
 
-# Contest Apps
+## Contest Apps
 ### ContestsIndexContainer
   - ContestIndexItem 
 
-# Subscribers
+## Subscribers
 ### SubscribersIndexContainer 
   - SearchBar
   - SubscribersIndex 
@@ -44,7 +44,7 @@
  ## NavBar
   - Segments (Sort subscribers and rerender SubscribersIndex)
 
-# Segments
+## Segments
 ### SegmentsContainer 
   - SegmentForm
 
