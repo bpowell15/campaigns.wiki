@@ -38,3 +38,4 @@ Subscribers
 | email | string | not null, unique | 
 | type | string | not null, default: subscriber | 
 | last_activity | datetime | not null | 
+| created_at | datetime | not null | 
