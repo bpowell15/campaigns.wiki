@@ -1,50 +1,15 @@
+## User Auth
+### Devise Gem
 
-# General 
-### App 
-  - Navbar
-  - User Navbar
-  - Main Page
-# Session Form
-### SessionFormContainer
-  - SessionForm
-
-# Dashboard/ CampaignShow
-### CampaignShowContainer
-  - SubscriberStatistics
-  - Actions (New Campaign, New Segment, Design Upload)
-  - Feedback
-  - VisitorSources 
-
-# Campaign Form
-### CampaignFormContainer
-  - CampaignType
-  -CampaignForm (based on type) 
-    + (Title, language, start, end, where to share) 
-
-# User Nav
-### UserNavContainer
-  - CampaignIndex
-    + CampaingIndexItem
-  - AccountNav 
-
-
-# User Profile 
-### UserInfoContainer
-  - UserInfoForm
-
-# Contest Apps
-### ContestsIndexContainer
-  - ContestIndexItem 
-
-# Subscribers
-### SubscribersIndexContainer 
-  - SearchBar
-  - SubscribersIndex 
-  - SubscribersIndexItem
- ## NavBar
-  - Segments (Sort subscribers and rerender SubscribersIndex)
-
-# Segments
-### SegmentsContainer 
-  - SegmentForm
-
+## Campaigns
+1. Users can create edit delete and share campaigns
+ - Adequate styling
+ - Smooth, bug-free navigation
+2. Campaigns can have subscribers
+ - Subscribers can increase chance of winning by having other people sign up using a personal link 
+ - Adequate styling
+ - Smooth, bug-free navigation
+3. Campaigns can be deployed on social media
+ - Ability to make custom design layouts
+ - Adequate styling
+ - Smooth, bug-free navigation
