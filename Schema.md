@@ -14,3 +14,14 @@ Users
 |session_token| string    | not null, indexed, unique | 
 |created_at   | datetime  | not null                  | 
 
+```
+Campaigns 
+```
+| Column Name | Data Type | Details                   | 
+|:-----------:|:---------:|:-------------------------:|
+
+``` 
+Subscribers 
+``` 
+| Column Name | Data Type | Details                   | 
+|:-----------:|:---------:|:-------------------------:|
