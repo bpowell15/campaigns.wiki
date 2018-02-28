@@ -13,3 +13,7 @@
  - Ability to make custom design layouts
  - Adequate styling
  - Smooth, bug-free navigation
+4. User Auth 
+ - Devise Gem
+ - Adequate styling
+ - Smooth, bug-free navigation
