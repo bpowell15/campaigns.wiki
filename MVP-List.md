@@ -3,8 +3,8 @@
 
 ## Campaigns
 1. Users can create edit delete and share campaigns
- - Adequate styling
- - Smooth, bug-free navigation
+  - Adequate styling
+  - Smooth, bug-free navigation
 2. Campaigns can have subscribers
  - Subscribers can increase chance of winning by having other people sign up using a personal link 
  - Adequate styling
